@@ -1,12 +1,21 @@
-# AERIS: AI-Enabled Real-Time Digital Twin & Telemetry System for MALE UAV Piston Engines
+<div align="center">
 
-> **An Independent R&D Engineering Initiative**  
-> **Target Platform:** Ground Control Station (GCS) Cockpit & Airbase Workflows. 
-> **Project Developers:** Abhijna Nairy & Abhinav Bagali
+# AERIS
+
+### Aero Engine Reliability & Integrity System
+
+**AI-Enabled Real-Time Digital Twin & Telemetry System for MALE UAV Piston Engines**
+
+</div>
+
+
+>    **An Independent R&D Engineering Initiative**  
+>    **Target Platform:** Ground Control Station (GCS) Cockpit & Airbase Workflows.
+>    **Project Developers:** Abhijna Nairy & Abhinav Bagali
 
 ---
 
-## 🚁 Project Overview
+## 📌 Project Overview
 **AERIS** (*Aero Engine Reliability & Integrity System*) is an indigenous, full-stack, software-based Digital Twin and agentic decision-support platform engineered for Medium-Altitude Long-Endurance (MALE) UAV aero piston engines. 
 
 Current aero piston engine monitoring systems in MALE UAVs are reactive, static, and isolated—flagging issues only after physical component failure has begun. AERIS addresses this core operational deficit by coupling **physics-guided Exhaust Gas Temperature (EGT) Digital Twin regression** with **data-driven XGBoost anomaly detection**[cite: 1, 2]. The platform evaluates live thermal stress, projects Remaining Useful Life (RUL) trajectories, and delivers airworthiness-verified maintenance actions.
@@ -66,25 +75,29 @@ aeris/
 └── vectorstore/                                    # Persistent ChromaDB Vector Storage[cite: 1]
 ```
 
-🚀 Installation & Local Deployment
-Prerequisites
-Python 3.11+
+⚙️ Installation & Local Deployment
+### Prerequisites
 
-Node.js (v18+) and npm
-
-Groq API Key
+   1. Python 3.11+.
+   2. Node.js (v18+) and npm
+   3. Groq API Key
 ```
 # Clone the repository
-git clone [https://github.com/AbhinavBagali0406/AERIS.git](https://github.com/AbhinavBagali0406/AERIS.git)
-cd AERIS
+   git clone [https://github.com/AbhinavBagali0406/AERIS.git](https://github.com/AbhinavBagali0406/AERIS.git)
+   cd AERIS
+
 # Create and activate virtual environment
-python -m venv venv
+   python -m venv venv
+
 # On Windows PowerShell:
-venv\Scripts\activate
+   venv\Scripts\activate
+
 # On Linux/macOS:
-source venv/bin/activate
+   source venv/bin/activate
+
 # Install Python requirements
-pip install -r requirements.txt
+   pip install -r requirements.txt
+
 ```
 ---
 2. Configure Environment Variables
@@ -108,7 +121,6 @@ pip install -r requirements.txt
    cd gcs_dashboard
    npm install
    npm run dev
-   
    ```
 ## 🛡️ LLM Safety Judge & Airworthiness Compliance
 To meet airworthiness standards, generative AI outputs must be validated before presentation to operators. AERIS uses a two-stage guardrail system:
