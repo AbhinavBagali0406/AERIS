@@ -1,0 +1,50 @@
+# Environment & Secrets
+.env
+.env.*
+*.env
+
+# Python Caches & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Node.js / React Dashboard Build Artifacts
+gcs_dashboard/node_modules/
+gcs_dashboard/dist/
+gcs_dashboard/.vite/
+
+# ML Models & Heavy Checkpoints
+*.pkl
+*.pth
+*.h5
+*.onnx
+xgboost_aero_piston_model.pkl
+models/*
+!models/.gitkeep
+
+# Large Datasets & Processed Files
+*.csv
+*.parquet
+*.jsonl
+data/raw/*
+data/processed/*
+data/outputs/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/outputs/.gitkeep
+aeris_person1_engine_state_degradation_rul.csv
+
+# Vector Stores & Databases
+vectorstore/
+*.db
+*.sqlite3
+
+# IDE & OS Specific
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
