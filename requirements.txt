@@ -1,0 +1,30 @@
+# --- Core Backend & Web Framework ---
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-dotenv>=1.0.1
+
+# --- Agentic AI & RAG Decision Engine ---
+langchain>=0.1.13
+langchain-core>=0.1.33
+langchain-community>=0.0.29
+langchain-groq>=0.1.0
+langgraph>=0.0.30
+
+# --- Vector Store & Embeddings ---
+chromadb>=0.4.24
+sentence-transformers>=2.5.1
+huggingface-hub>=0.21.4
+
+# --- Data Processing, Storage & Analytics ---
+pandas>=2.2.0
+numpy>=1.26.4
+pyarrow>=15.0.0
+
+# --- Machine Learning Core ---
+xgboost>=2.0.3
+scikit-learn>=1.4.1.post1
+torch>=2.2.0
+
+# --- System Utilities ---
+requests>=2.31.0
