@@ -11,7 +11,7 @@
 
 >    **An Independent R&D Engineering Initiative**  
 >    **Target Platform:** Ground Control Station (GCS) Cockpit & Airbase Workflows.
->    **Project Developers:** Abhijna Nairy & Abhinav Bagali
+>    **Project Developers:** Abhijna A & Abhinav Bagali
 
 ---
 
@@ -133,5 +133,5 @@ To meet airworthiness standards, generative AI outputs must be validated before 
   3. _**Disclaimer** — AERIS is an independent research prototype designed to demonstrate the feasibility of the proposed methodology for UAV engine health monitoring._
 
 ## 📜 Authors & Acknowledgments
-  1. **Lead Developers**: Abhijna Nairy & Abhinav Bagali
+  1. **Lead Developers**: Abhijna A & Abhinav Bagali
   2. **Institutional Context**: Computer Science & Engineering, RNS Institute of Technology
