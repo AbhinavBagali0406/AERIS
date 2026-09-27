@@ -1,0 +1,19 @@
+Category,Metric,Value,Unit
+Summary,Total Frames,10,Count
+Summary,Grounding Accuracy,50.00,%
+Summary,Hallucination Rejection Rate,40.00,%
+Summary,Loopback Correction Rate,100.00,%
+Summary,Mean Latency,8363.53,ms
+Summary,P50 Latency,3190.96,ms
+Summary,P95 Latency,29747.70,ms
+Summary,P99 Latency,32983.19,ms
+Frame Log,Frame 10,State: NORMAL | Passes: 1 | Grounded: False,4.77 ms
+Frame Log,Frame 50,State: NORMAL | Passes: 1 | Grounded: False,2.02 ms
+Frame Log,Frame 100,State: NORMAL | Passes: 1 | Grounded: False,1.99 ms
+Frame Log,Frame 250,State: NORMAL | Passes: 1 | Grounded: False,1.78 ms
+Frame Log,Frame 500,State: NORMAL | Passes: 1 | Grounded: False,1.78 ms
+Frame Log,Frame 600,State: CAUTION | Passes: 3 | Grounded: True,11206.57 ms
+Frame Log,Frame 607,State: CAUTION | Passes: 2 | Grounded: True,6377.16 ms
+Frame Log,Frame 608,State: CAUTION | Passes: 2 | Grounded: True,24804.6 ms
+Frame Log,Frame 609,State: CAUTION | Passes: 2 | Grounded: True,33792.06 ms
+Frame Log,Frame 938,State: CAUTION | Passes: 1 | Grounded: True,7442.53 ms
